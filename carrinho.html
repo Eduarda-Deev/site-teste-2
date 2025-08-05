@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>Carrinho</title>
+    <link rel="stylesheet" href="CSS/Carrinho.css">
+</head>
+
+<body>
+    <header class="header bg-body-tertiary">
+
+        <!-- Navegação -->
+        <nav class="navbar navbar-expand-lg">
+
+            <ul class="navbar-nav mx-auto">
+
+                <!-- dark mode -->
+                <nav class="navbar navbar-expand-lg">
+                    <button id="darkModeToggle" class="btn btn-outline-dark">Modo Escuro</button>
+                </nav>
+
+                <!-- Logo da loja -->
+                <img src="img/logo.png" alt="Logo Dev NewClothes" class="logo" style="height: 60px;">
+
+                <!-- Carrinho -->
+                <a href="carrinho.html" class="cart-icon" title="Ver carrinho">
+                    <i class="bi bi-cart-check" style="font-size: 2.5rem;"></i>
+                </a>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="Inicio.html">Página Inicial</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="login.html">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sobreNos.html">Sobre Nós</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="produtos.html">Produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contato.html">Contato</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ajuda.html">Ajuda</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <div class="cart-container">
+        <div class="cart-header">Carrinho</div>
+
+        <!-- Item 1 -->
+        <div class="cart-item">
+            <img src="img/Calça 1.png" alt="Essential White Tee">
+            <div class="cart-item-name">Calça Verde Menta</div>
+            <div class="quantity-controls">
+                <button>-</button>
+                <input type="number" value="1" min="1">
+                <button>+</button>
+            </div>
+            <div class="cart-item-price">$75.00</div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="cart-item">
+            <img src="img/camiseta 1.png" alt="Classic Blue Jeans">
+            <div class="cart-item-name">Camiseta Verão</div>
+            <div class="quantity-controls">
+                <button>-</button>
+                <input type="number" value="1" min="1">
+                <button>+</button>
+            </div>
+            <div class="cart-item-price">$40.00</div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="cart-item">
+            <img src="img/shorts 1.png" alt="Comfort Grey Hoodie">
+            <div class="cart-item-name">Shorts Jeans</div>
+            <div class="quantity-controls">
+                <button>-</button>
+                <input type="number" value="1" min="1">
+                <button>+</button>
+            </div>
+            <div class="cart-item-price">$45.00</div>
+        </div>
+
+        <!-- Footer -->
+        <div class="cart-footer">
+            <div class="subtotal">Subtotal: $160.00</div>
+            <button>Checkout</button>
+        </div>
+    </div>
+    <script>
+        const toggleButton = document.getElementById('darkModeToggle');
+        const body = document.body;
+
+        toggleButton.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+
+            // Alterar o texto do botão
+            if (body.classList.contains('dark-mode')) {
+                toggleButton.textContent = 'Modo Claro';
+            } else {
+                toggleButton.textContent = 'Modo Escuro';
+            }
+        });
+    </script>
+</body>
+
+</html>

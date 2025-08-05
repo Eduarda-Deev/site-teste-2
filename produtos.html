@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>Produtos</title>
+    <link rel="stylesheet" href="CSS/Produtos.css">
+
+</head>
+
+<body>
+    <header class="header bg-body-tertiary">
+
+        <!-- Navegação -->
+        <nav class="navbar navbar-expand-lg">
+
+            <ul class="navbar-nav mx-auto">
+
+                <!-- dark mode -->
+                <nav class="navbar navbar-expand-lg">
+                    <button id="darkModeToggle" class="btn btn-outline-dark">Modo Escuro</button>
+                </nav>
+
+                <!-- Logo da loja -->
+                <img src="img/logo.png" alt="Logo Dev NewClothes" class="logo" style="height: 60px;">
+
+                <!-- Carrinho -->
+                <a href="carrinho.html" class="cart-icon" title="Ver carrinho">
+                    <i class="bi bi-cart-check" style="font-size: 2.5rem;"></i>
+                </a>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="Inicio.html">Página Inicial</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Login.html">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sobreNos.html">Sobre Nós</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="produtos.html">Produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contato.html">Contato</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ajuda.html">Ajuda</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <h1 class="text-center">Produtos:</h1>
+
+    <p class="text-center">Confira nossas novidades e aproveite para garantir as peças mais desejadas da coleção!</p>
+
+    <section class="container mt-5">
+
+        <div class="card" style="width: 15rem;">
+            <img src="img/vestido 1.png" class="card-img-top" alt="Camiseta com estampa 'AMOR' da nova coleção">
+            <div class="card-body">
+                <h5 class="card-title">Vestido VERÃO</h5>
+                <p class="card-text">Elegância fresca para dias ensolarados 🌼
+                    Esse vestido longo com estampa floral preta e branca traduz a leveza do verão com um toque romântico
+                    e moderno.</p>
+                </p>
+                <a href="#" class="btn btn-primary">Carrinho</a>
+            </div>
+        </div>
+
+        <div class="card" style="width: 15rem;">
+            <img src="img/camiseta 1.png" class="card-img-top" alt="Camiseta com estampa 'AMOR' da nova coleção">
+            <div class="card-body">
+                <h5 class="card-title">Camiseta AMOR</h5>
+                <p class="card-text">Nova peça queridinha da coleção: camiseta "AMOR", perfeita para compor looks leves,
+                    estilosos e cheios de personalidade.</p>
+                <a href="#" class="btn btn-primary">Carrinho</a>
+            </div>
+        </div>
+
+        <div class="card" style="width: 15rem;">
+            <img src="img/camiseta 2.png" class="card-img-top" alt="Camiseta com estampa 'CÁPSULA' da nova coleção">
+            <div class="card-body">
+                <h5 class="card-title">Camiseta CÁPSULA</h5>
+                <p class="card-text">Nova camiseta da coleção cápsula 🌞🌙🌼
+                    Para meninas que expressam estilo com leveza, conexão com a natureza e um toque místico..</p>
+                <a href="#" class="btn btn-primary">Carrinho</a>
+            </div>
+        </div>
+
+        <div class="card" style="width: 15rem;">
+            <img src="img/Calça 1.png" class="card-img-top" alt="Calça Wid Leg Verde Menta da nova coleção">
+            <div class="card-body">
+                <h5 class="card-title">Calça verde menta</h5>
+                <p class="card-text">A calça wide leg verde menta chegou para conquistar corações 💚
+                    Soltinha e tecido confortável, perfeita para compor looks estilosos!</p>
+                <a href="#" class="btn btn-primary">Carrinho</a>
+            </div>
+        </div>
+
+        <div class="card" style="width: 15rem; ">
+            <img src="img/shorts 1.png" class="card-img-top" alt="Shorts Jeans da nova coleção">
+            <div class="card-body">
+                <h5 class="card-title">Shorts Jeans</h5>
+                <p class="card-text">O clássico indispensável do verão ☀️
+                    Nosso short jeans com corte reto e cintura alta combina conforto e estilo em qualquer look.
+                    Versátil, moderno e atemporal!!</p>
+                <a href="#" class="btn btn-primary">Carrinho</a>
+            </div>
+    </section>
+
+    <script>
+        const toggleButton = document.getElementById('darkModeToggle');
+        const body = document.body;
+
+        toggleButton.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+
+            // Alterar o texto do botão
+            if (body.classList.contains('dark-mode')) {
+                toggleButton.textContent = 'Modo Claro';
+            } else {
+                toggleButton.textContent = 'Modo Escuro';
+            }
+        });
+    </script>
+</body>
+
+</html>

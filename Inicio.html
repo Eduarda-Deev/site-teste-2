@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>Site Institucional</title>
+    <link rel="icon" href="img/logo.png" type="image/png">
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+
+<body>
+
+    <!-- //Cabeçalho do site// -->
+    <header class="header bg-body-tertiary">
+        <!-- Navegação -->
+        <nav class="navbar navbar-expand-lg">
+
+            <ul class="navbar-nav mx-auto">
+
+                <!-- dark mode -->
+                <nav class="navbar navbar-expand-lg">
+                    <button id="darkModeToggle" class="btn btn-outline-dark">Modo Escuro</button>
+                </nav>
+
+                <!-- Logo da loja -->
+                <img src="img/logo.png" alt="Logo Dev NewClothes" class="logo" style="height: 60px;">
+
+                <!-- Carrinho -->
+                <a href="carrinho.html" class="cart-icon" title="Ver carrinho">
+                    <i class="bi bi-cart-check" style="font-size: 2.5rem;"></i>
+                </a>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="Inicio.html">Página Inicial</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="login.html">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sobreNos.html">Sobre Nós</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="produtos.html">Produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contato.html">Contato</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ajuda.html">Ajuda</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- carrossel (logo, loja e localização) -->
+    <div class="content-wrapper">
+
+        <div class="col-3 p-3 mb-2">
+            <h2>Bem-vindo à NewClothes!</h2>
+            <p>Descubra peças modernas, cheias de atitude e feitas para realçar sua essência.</p>
+            <br>
+            <div class="text-center">
+                <a href="produtos.html" class="btn btn-primary">Ver Produtos</a>
+            </div>
+        </div>
+
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/Banner.png" class="d-block w-100" alt="Banner da Loja">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/Fachada.png" class="d-block w-100" alt="Fachada da Loja">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/Loja 2.png" class="d-block w-100" alt="Produtos da Loja">
+                </div>
+                <div class="carousel-item">
+                    <video class="d-block w-100" controls>
+                        <source src="img/video site.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+    </div>
+    <!-- //Fim do carrossel// -->
+
+
+
+    <font class="text-center mt-5">
+        <p>&copy; 2025 NewClothes. Todos os direitos reservados.</p>
+    </font>
+    <script>
+        const toggleButton = document.getElementById('darkModeToggle');
+        const body = document.body;
+
+        toggleButton.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+
+            // Alterar o texto do botão
+            if (body.classList.contains('dark-mode')) {
+                toggleButton.textContent = 'Modo Claro';
+            } else {
+                toggleButton.textContent = 'Modo Escuro';
+            }
+        });
+    </script>
+</body>
+
+</html>

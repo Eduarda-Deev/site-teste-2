@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>Sobre Nós</title>
+    <link rel="stylesheet" href="CSS/Sobre.css">
+</head>
+
+<body>
+
+    <!-- //Cabeçalho do site// -->
+    <header class="header bg-body-tertiary">
+
+        <!-- Navegação -->
+        <nav class="navbar navbar-expand-lg">
+
+            <ul class="navbar-nav mx-auto">
+
+                <!-- dark mode -->
+                <nav class="navbar navbar-expand-lg">
+                    <button id="darkModeToggle" class="btn btn-outline-dark">Modo Escuro</button>
+                </nav>
+
+                <!-- Logo da loja -->
+                <img src="img/logo.png" alt="Logo Dev NewClothes" class="logo" style="height: 60px;">
+
+                <!-- Carrinho -->
+                <a href="carrinho.html" class="cart-icon" title="Ver carrinho">
+                    <i class="bi bi-cart-check" style="font-size: 2.5rem;"></i>
+                </a>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="Inicio.html">Página Inicial</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="login.html">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sobreNos.html">Sobre Nós</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="produtos.html">Produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contato.html">Contato</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ajuda.html">Ajuda</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <h1>Sobre Nós</h1>
+
+    <div class="box">
+
+        <section>
+            <h2>Quem Somos:</h2>
+            <p>A nossa marca nasceu da paixão por expressar a individualidade através da moda. Somos uma empresa de
+                roupas focada em um estilo <strong> jovem, contemporâneo e moderno</strong>, criando peças que não
+                apenas seguem as
+                últimas tendências, mas que também incentivam a autoexpressão.
+                <br> <br>
+                Acreditamos que a moda é uma forma de arte e uma ferramenta poderosa para contar a sua história. Cada
+                coleção é pensada para quem vive o presente com atitude e autenticidade, unindo design inovador,
+                conforto e qualidade. Junte-se a nós e descubra o seu próximo look.
+            </p>
+
+            <h2>Nossa Missão:</h2>
+            <p>Nosso objetivo é proporcionar qualidade e inovação em tudo o que fazemos.</p>
+
+            <h2>Nossos Valores:</h2>
+            <ul>
+                <li>Qualidade</li>
+                <li>Inovação</li>
+                <li>Compromisso com o cliente</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Nossa Empresa. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        const toggleButton = document.getElementById('darkModeToggle');
+        const body = document.body;
+
+        toggleButton.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+
+            // Alterar o texto do botão
+            if (body.classList.contains('dark-mode')) {
+                toggleButton.textContent = 'Modo Claro';
+            } else {
+                toggleButton.textContent = 'Modo Escuro';
+            }
+        });
+    </script>
+</body>
+
+</html>

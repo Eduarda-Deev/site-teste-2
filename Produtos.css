@@ -1,0 +1,217 @@
+@media (max-width: 768px) {
+    body {
+        font-size: 8px;
+    }
+
+    .header img {
+        height: 50px;
+    }
+
+    .container-fluid {
+        padding: 100px;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    section {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 7px;
+    }
+
+    .header img {
+        height: 40px;
+    }
+
+    .container-fluid {
+        padding: 50px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    section {
+        gap: 20px;
+    }
+}
+:root {
+    --white: #ffffff;
+    --main-color: #e51d8b;
+    --roxo: #a409d7;
+    --font-size: 10px;
+    --black: #000;
+    --cinza: #d5cfcf;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+}
+
+body {
+    background-color: var(--main-color);
+    color: var(--white);
+    font-size: var(--font-size);
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px var(--black);
+}
+
+.header {
+    background-color: var(--white);
+    color: var(--white);
+    /* tom claro (pode trocar) */
+    border-bottom: 1px solid var(--cinza);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+.header img {
+    height: 60px;
+    transition: transform 0.3s ease;
+}
+
+.header img:hover {
+    transform: scale(1.05);
+}
+
+
+.container-fluid {
+    padding: 150px;
+    margin-top: 25px;
+    position: fixed;
+}
+
+/* Navbar */
+.navbar-nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    /* Centraliza os itens da navbar */
+    font-size: 20px;
+}
+
+.nav-item {
+    list-style: none;
+    text-align: center;
+}
+
+.navbar-nav .nav-link {
+    color: var(--black);
+    font-weight: 500;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--black);
+    border-bottom: 2px solid var(--roxo);
+}
+
+/* Navbar ativo */
+.navbar-nav .nav-link.active {
+    color: var(--black);
+    font-weight: bold;
+    border-bottom: 2px solid var(--roxo);
+}
+
+/* carrinho */
+.cart-icon {
+    color: var(--black);
+    transition: color 0.3s;
+    margin-top: 0px;
+}
+
+.cart-icon:hover {
+    color: var(--roxo);
+}
+
+h1 {
+    font-size: 3.5rem;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 1rem;
+}
+
+section { 
+    display: flex;
+    flex-direction: row;
+    gap: 60px; /* Aumenta o espaço entre os divs */
+    justify-content: center;
+    align-items: center;
+}
+
+/* dark mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+  }
+  
+  .cart-container.dark-mode {
+    background-color: #1f1f1f;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  }
+  
+  .cart-header.dark-mode {
+    color: #e0e0e0;
+  }
+  
+  .cart-item.dark-mode {
+    border-bottom: 1px solid #333;
+  }
+  
+  .cart-item-name.dark-mode,
+  .cart-item-price.dark-mode {
+    color: #e0e0e0;
+  }
+  
+  .quantity-controls button.dark-mode {
+    background-color: #333;
+    color: #e0e0e0;
+  }
+  
+  .cart-footer.dark-mode .subtotal {
+    color: #e0e0e0;
+  }
+  
+  .cart-footer button.dark-mode {
+    background-color: #333;
+    color: #e0e0e0;
+  }
+  
+  .cart-footer button.dark-mode:hover {
+    background-color: #555;
+  }
